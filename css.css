@@ -1,0 +1,204 @@
+/*
+Vamos definir uma paleta de cores com base no Instagram do Neves:
+Tom de branco: #FFFBE9
+Tom de azul: #4D9DE0
+Tom de azul claro: #A6CCE5
+Tom de marrom: #6E3838
+Tom de marrom claro: #B79A91
+*/
+
+html,
+body {
+    background-color: #FFFBE9;
+    margin: 0;
+    padding: 0;
+    color: #6E3838;
+    font-family: 'IBM Plex Mono', monospace;
+}
+
+h1 {
+    font-family: 'IBM Plex Mono', monospace;
+}
+
+.typewriter {
+    margin: 2vh 0 2vh 0;
+    font-weight: 500;
+    font-size: 1.55em;
+}
+
+p {
+    margin: 0 auto;
+    width: 90%;
+    max-width: 30em;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+img {
+    max-width: 35%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px 20px 0 0;
+}
+
+.linha-cores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    width: 90%;
+    max-width: 35%;
+    margin: 0 auto;
+}
+
+.azul,
+.azul-claro,
+.bege,
+.marrom,
+.marrom-claro {
+    width: 100%;
+    height: 100px;
+}
+
+.azul {
+    background-color: #4D9DE0;
+    border-radius: 0 0 0px 20px;
+}
+
+.azul-claro {
+    background-color: #A6CCE5;
+}
+
+.bege {
+    background-color: #FFFBE9;
+}
+
+.marrom {
+    background-color: #6E3838;
+}
+
+.marrom-claro {
+    background-color: #B79A91;
+    border-radius: 0 0 20px 0px;
+}
+
+.p-margem4vh {
+    margin: 8vh auto 2vh auto;
+}
+
+.linha-tweets {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    max-width: 20%;
+    margin: 0 auto;
+}
+
+.linha-tweets img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.galeria-neves p{
+    margin-top:2vh;
+}
+
+.galeria-neves img{
+    border-radius: 20px;
+}
+
+#foto-pilots {
+    border-radius: 20px;
+    margin-top: 5vh;
+    max-height: 40vh;
+}
+
+#frase-importante {
+    font-weight: 700;
+    font-size: 1.25em;
+}
+
+.linha{ 
+    border:solid 1px #6E3838;
+    width: 60%;
+    margin: 5vh auto;
+}
+
+#frase-final {
+    color:#4D9DE0;
+    font-weight: 700;
+    font-size: 1.25em;
+}
+
+#italico {
+    font-style: italic;
+}
+
+.spoiler {
+    background-color: #B79A91;
+    color: #FFFBE9;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    padding: 5vh 10vw 0 10vw;
+
+}
+
+.spoiler img {
+    align-items: center;
+    max-width: 23vw;
+    height: auto;
+    border-radius: 20px;
+}
+
+.div1 {
+    grid-row: span 3 / span 3;
+}
+
+.div2 {
+    grid-row: span 4 / span 4;
+}
+
+.div4 {
+    grid-row: span 4 / span 4;
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+
+.div5 {
+    grid-row-start: 5;
+}
+
+#frase-futuro{
+    color: #FFFBE9;
+    background-color: #B79A91;
+    margin: 10vh 0 0 0;
+    width: 100vw;
+    border-radius: 0 20px 0 0;
+    padding: 1vh 0 2vh 0;
+
+}
+
+#frase-futuro span{
+    font-size: 0.75em;
+}
+
+.mensagem-mobile{
+    display: none;
+}
+
+@media (max-width: 1200px){
+    div, p, img{
+        display: none;;
+    }
+    
+    .mensagem-mobile{
+        display: block;
+        text-align: justify;
+        margin: 20vh auto;
+        font-size: 1.5em;
+        color: #6E3838;
+        padding: 0 4vw;
+        line-height: 1.5em;
+    }
+}
