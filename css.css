@@ -136,11 +136,10 @@ img {
 .spoiler {
     background-color: #B79A91;
     color: #FFFBE9;
-    padding: 1rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(5, 1fr);
-    padding: 5vh 10vw 0 10vw;
+    padding: 5vh 10vw 5vh 10vw;
 
 }
 
