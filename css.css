@@ -201,3 +201,15 @@ img {
         line-height: 1.5em;
     }
 }
+
+.link-v{
+    color: #4D9DE0;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.link-v:hover{
+    font-size: 1.2em;
+    text-decoration: underline;
+    color: #A6CCE5;
+}

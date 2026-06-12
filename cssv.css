@@ -1,0 +1,78 @@
+/*
+Vamos definir uma paleta de cores com base no Instagram do Neves:
+Tom de branco: #FFFBE9
+Tom de azul: #4D9DE0
+Tom de azul claro: #A6CCE5
+Tom de marrom: #6E3838
+Tom de marrom claro: #B79A91
+*/
+
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    background-color: #f8f8f8;
+}
+
+.ps {
+
+    font-size: 0.6rem;
+    color: #333;
+    margin-top: 20px;
+}
+
+body {
+    font-family: 'IBM Plex Mono', monospace;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    z-index: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+a:hover {
+    color: #4D9DE0;
+}
+
+.p-espaco {
+    margin: 5vh 0 -1vh 0;
+}
+
+p {
+    width: 60%;
+}
+
+.estrangeirismo {
+    color: #4D9DE0;
+
+    font-style: italic;
+}
+
+img {
+    width: 20%;
+
+    height: auto;
+    margin: 2vw 1vw 1vw 1vw;
+}
+
+.adendo {
+    font-size: 0.6rem;
+    color: #333;
+    margin-top: 10px;
+}
+
+.fim{
+    text-align: right;
+    color:red;
+}
